@@ -1,0 +1,31 @@
+<html>
+
+<head>
+    <title></title>
+</head>
+
+<body>
+    <h1>Number input</h1>
+    <p>Input:</p><input type="text" id="input1">
+    <button onclick="test()">Submit</button>
+    <p id="errormsg"></p>
+    <script>
+        function test()
+        {
+            const message = document.getElementById("errormsg");
+            message.innerHTML = "";
+            var inp = document.getElementById("input1");
+            parseInt(inp);
+            try {
+                if (inp > 10) throw "is greater than 10";
+
+            }
+
+            catch (err) {
+                message.innerHTML = "input " + err;
+            }
+        }
+    </script>
+</body>
+
+</html>

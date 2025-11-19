@@ -1,0 +1,21 @@
+<html>
+
+<head>
+    <title>Try and catch</title>
+</head>
+
+<body>
+    <h1>Try and catch</h1>
+    <p id="errormsg"></p>
+    <script>
+        try {
+            addalert("Welcome guest")
+        }
+
+        catch (err) {
+            document.getElementById("errormsg").innerHTML = err.message
+        }
+    </script>
+</body>
+
+</html>
